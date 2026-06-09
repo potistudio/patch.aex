@@ -1,6 +1,7 @@
 [workspace]
 resolver = "3"
-members = ["crates/*"]
+members = ["crates/*", "xtask"]
+default-members = ["crates/plugin"]
 
 [workspace.package]
 version = "0.0.1"
@@ -12,3 +13,8 @@ edition = "2024"
 [profile.release]
 codegen-units = 1
 lto = true
+
+[workspace.dependencies]
+hooker = { path = "crates/hooker" }
+logger = { path = "crates/logger" }
+plugin = { path = "crates/plugin" }

@@ -1,0 +1,15 @@
+[package]
+name = "plugin"
+version = { workspace = true }
+authors = { workspace = true }
+license = { workspace = true }
+edition = { workspace = true }
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+after-effects = "0.4.0"
+
+[build-dependencies]
+pipl = { git = "https://github.com/virtualritz/after-effects.git", branch = "master" }
